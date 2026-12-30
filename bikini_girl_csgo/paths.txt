@@ -1,0 +1,20 @@
+BIKINI GIRL PORTED TO CSGO BY VOIKANAA
+
+// PLAYER
+models/player/custom_player/voikanaa/misc/bikini_girl.mdl
+models/player/custom_player/voikanaa/misc/bikini_girl.phy
+models/player/custom_player/voikanaa/misc/bikini_girl.vvd
+models/player/custom_player/voikanaa/misc/bikini_girl.dx90.vtx
+
+// MATERIALS
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Hair_N.vtf
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Head_D.vmt
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Head_D.vtf
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Head_N.vtf
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Body_D.vmt
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Body_D.vtf
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Body_N.vtf
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Eyelash_D.vmt
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Eyelash_D.vtf
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Hair_D.vmt
+materials/models/player/voikanaa/misc/bikini_girl/BikiniGirl_Hair_D.vtf
