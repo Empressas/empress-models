@@ -1,0 +1,64 @@
+Привет, Дорогой Друг! Я занимаюсь портированием скинов для игры CSS v34, CSS OB, CS GO уже 8 лет, все это я делаю на добровольной основе , потому что я люблю игры на движке Source.
+
+У меня есть свой сайт, он мне не приносит никаких доходов, он создан просто для того чтобы я мог заливать туда свои скины, также я совсем недовано создал группу VK, куда я заливаю свои скины. 
+
+Если же вас интересует индивидуальный скин или модель, в зависимости от своей занятости, я могу выполнить  ваши  заказы за определенную платы, вам всего лишь надо написать мне! 
+
+мой сайт http://www.sourcem.ru
+моя группа VK https://vk.com/club194153857
+STEAM  http://steamcommunity.com/id/NF_godcss
+
+Если вам нравятся мои работы, вы можете пожертвовать мне любую сумму на добровольной основе, я буду вам очень благодарен, и у меня будет еще большее желание радовать вас скинами!
+
+https://www.donationalerts.com/r/nf_godcss
+
+Спасибо за внимание!)
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////////
+
+Hello, Dear Friend! I have been porting skins for CSS v34, CSS OB, CS GO for 8 years, I do all this on a voluntary basis, because I love games on the Source engine.
+
+I have my own website, it does not bring me any income, it was created just so that I could upload my skins there, I also created the VK group for a very short time, where I upload my skins.
+
+If you are interested in an individual skin or model, depending on your employment, I can fulfill your orders for a certain fee, you just need to write to me!
+
+my website http://www.sourcem.ru
+my VK group https://vk.com/club194153857
+STEAM http://steamcommunity.com/id/NF_godcss
+
+If you like my work, you can donate any amount to me on a voluntary basis, I will be very grateful to you, and I will have an even greater desire to please you with skins!
+
+https://www.donationalerts.com/r/nf_godcss
+
+Thank you for your attention!)
+
+//////////////////////////////////////////////////////////////////////////////////////////////////
+
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_fix.mdl
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_fix.phy
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_fix.vvd
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_fix.dx90.vtx
+
+
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_arms_fix.dx90.vtx
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_arms_fix.mdl
+models/player/custom_player/night_fighter/re2/bdsm_claire/bdsm_claire_arms_fix.vvd
+
+
+materials/models/player/night_fighter/re2/bdsm_claire/body.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/body_n.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/face.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/face_n.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/hair_fix.vmt
+materials/models/player/night_fighter/re2/bdsm_claire/hair.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/head.vmt
+materials/models/player/night_fighter/re2/bdsm_claire/acc.vmt
+materials/models/player/night_fighter/re2/bdsm_claire/acc.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/acc_n.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/acc2.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/acc2_n.vtf
+materials/models/player/night_fighter/re2/bdsm_claire/body.vmt
+
+
+//by Night Fighter
