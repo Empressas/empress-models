@@ -1,0 +1,12 @@
+// MONKEY
+// www.kaesar.info
+
+models/player/custom_player/kaesar/monkey/monkey.dx90.vtx
+models/player/custom_player/kaesar/monkey/monkey.mdl
+models/player/custom_player/kaesar/monkey/monkey.phy
+models/player/custom_player/kaesar/monkey/monkey.vvd
+
+materials/models/player/kaesar/monkey/monkey.vmt
+materials/models/player/kaesar/monkey/monkey.vtf
+materials/models/player/kaesar/monkey/monkey_n.vtf
+materials/models/player/kaesar/monkey/monkey_p.vtf
